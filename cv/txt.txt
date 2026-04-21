@@ -1,0 +1,144 @@
+LISTE DES PROJETS QUI RENTRENT DANS MON PORTFOLIO
+
+I/ SOLO 
+1. E-Enseignement
+2. Jeu Snack
+3. Holy Shop Congo
+4. 
+
+II/ D'ECOLE
+
+III/ D'ENTREPRISE
+
+Projets en entreprise (alternance)
+
+Amélioration et support d’un logiciel métier interne
+
+Rôle :
+Support technique + collaboration avec l’équipe produit et les développeurs.
+
+Technologies / outils utilisés :
+
+Jira
+Confluence
+Crisp
+Mattermost
+Microsoft Teams
+Microsoft 365
+Talentplug + jobboards (intégration outils RH)
+Analyse fonctionnelle et inspection du code
+Version orientée développement de tes missions
+Analyse et debugging d’applications internes
+Identification et reproduction de bugs applicatifs signalés par les utilisateurs.
+Analyse fonctionnelle du logiciel interne pour comprendre l’origine des problèmes.
+Collaboration directe avec les développeurs pour proposer des pistes de correction.
+Participation au suivi de plus de 50 anomalies détectées et remontées.
+
+Ce que ça montre côté dev :
+
+compréhension d’un produit logiciel
+logique de debugging
+analyse des comportements applicatifs
+communication avec les équipes techniques
+Gestion et qualification des incidents (vision technique)
+Analyse et priorisation de 50+ tickets par semaine.
+Qualification des incidents :
+bug applicatif
+problème d’accès
+erreur système
+demande d’évolution produit.
+Reproduction des erreurs pour faciliter la correction par les développeurs.
+Tests après déploiement des correctifs.
+
+Compétences techniques associées :
+
+QA / Test logiciel
+bug tracking
+analyse système
+support technique avancé
+Contribution à l’amélioration du logiciel interne
+Remontée des besoins utilisateurs aux équipes produit.
+Participation aux améliorations fonctionnelles de l’outil métier.
+Analyse des problèmes récurrents pour optimiser l’application.
+Suivi des correctifs déployés.
+
+Compétences proches du dev :
+
+product thinking
+analyse UX
+amélioration continue d’un logiciel
+Gestion des accès et architecture des outils
+Mise en place et gestion des droits utilisateurs.
+Vérification des habilitations sur les outils métiers.
+Support sur les intégrations entre plusieurs plateformes (ATS, jobboards, outils internes).
+
+Compétences techniques :
+
+gestion des systèmes
+compréhension d’architecture logicielle
+sécurité des accès
+Documentation technique et formation
+Création de documentation produit dans Confluence.
+Réalisation de vidéos de formation avec transcription par IA.
+Structuration de guides utilisateurs pour faciliter l’adoption du logiciel.
+Animation de sessions d’onboarding pour 20 à 50 utilisateurs.
+
+Compétences côté dev très valorisées :
+
+documentation technique
+knowledge base
+adoption produit
+transmission technique
+Version courte (CV développeur / tech)
+
+Customer Support Technique – Alternance
+
+Analyse et reproduction de bugs sur un logiciel métier interne.
+Gestion de plus de 50 tickets hebdomadaires via Jira.
+Collaboration avec les développeurs pour le debugging et l’amélioration du produit.
+Tests des correctifs après déploiement.
+Gestion des accès utilisateurs et des outils internes.
+Création de documentation technique et formation des utilisateurs.
+Participation à l’amélioration continue du produit.
+Ce qui est très intéressant dans ton profil (important pour recruteurs dev)
+
+Tu fais déjà un rôle proche de :
+
+Technical Support Engineer
+QA Tester
+Product Support Developer
+Dev Support / Bug Analyst
+
+Et ça peut évoluer vers :
+
+développeur
+QA engineer
+product engineer
+
+
+
+SECTION PHOTO UPLOAD DANS JS : 
+
+  /* ── Photo upload ────────────────────────────────────── */
+  const photoInput = document.getElementById('photo-input');
+  const photoImg   = document.getElementById('photo-img');
+  const photoPlaceholder = document.getElementById('photo-placeholder');
+  const photoFrame = document.getElementById('photo-frame');
+
+  if (photoInput && photoImg) {
+    [photoFrame, document.querySelector('.photo-upload-hint')].forEach(el => {
+      if (el) el.addEventListener('click', () => photoInput.click());
+    });
+
+    photoInput.addEventListener('change', function () {
+      const file = this.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        photoImg.src = e.target.result;
+        photoImg.style.display = 'block';
+        if (photoPlaceholder) photoPlaceholder.style.display = 'none';
+      };
+      reader.readAsDataURL(file);
+    });
+  }

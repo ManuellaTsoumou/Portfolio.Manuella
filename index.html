@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuella Tsoumou — Développeuse SLAM</title>
+  <meta name="description" content="Portfolio de Manuella Tsoumou, étudiante en BTS SIO option SLAM à l'Efrei Paris.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Progress -->
+  <div id="progress-bar"></div>
+
+  <!-- Back to top -->
+  <button id="back-top" aria-label="Retour en haut">↑</button>
+
+  <!-- ═══════════════════════════════════════ NAV -->
+  <nav id="navbar">
+    <div class="logo">MT<span>.</span></div>
+    <ul class="nav-links" id="nav-list" role="list">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#bts">BTS SIO</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#epreuve-e6">Epreuve E6</a></li>
+      <li><a href="#veille">Veille</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ HERO -->
+  <section id="accueil">
+    <div class="hero-bg-line"></div>
+    <div class="hero-bg-gradient"></div>
+    <div id="hero-particles"></div>
+
+    <div class="hero-inner">
+      <!-- Text -->
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          Disponible — Alternance 2024–2026
+        </div>
+
+        <h1 class="hero-name">
+          Manuella<br>
+          <span class="accent">Tsoumou</span>
+        </h1>
+
+        <p class="hero-description">
+          <span id="hero-typed">Développeuse Web</span>
+        </p>
+
+        <blockquote class="hero-quote">
+          « Je veux devenir la meilleure »
+        </blockquote>
+
+        <div class="hero-actions">
+          <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+          <a href="/cv/Manuella TSOUMOU -  GESTIONNAIRE DE BASE DE DONNE  - RECHERCHE D’alternance.pdf"
+            class="btn btn-outline">Télécharger le CV</a>
+          <a href="/cv/Tablea de compétences.pdf" class="btn btn-ghost">Tableau de synthèse</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+            </svg>
+            GitHub
+          </a>
+          <span class="social-sep"></span>
+          <a href="hwww.linkedin.com/in/manuella-tsoumou" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="hero-visual">
+        <div class="orbit-pill">PHP</div>
+        <div class="orbit-pill">Python</div>
+        <div class="orbit-pill">JavaScript</div>
+        <div class="orbit-pill">SQL</div>
+        <div class="orbit-pill">Java</div>
+
+        <div class="photo-orbit-ring r1"></div>
+        <div class="photo-orbit-ring r2"></div>
+        <div class="photo-pulse"></div>
+
+        <div class="photo-frame" id="photo-frame" role="button" tabindex="0" aria-label="Ajouter une photo">
+          <div class="photo-placeholder-inner" id="photo-placeholder">
+            <span class="ph-icon">👤</span>
+            <span>Cliquer pour<br>ajouter ma photo</span>
+          </div>
+         <img id="photo-img" src="/Images/Photo_De_Profil.jfif" alt="Manuella Tsoumou">
+        </div>
+
+        <span class="photo-upload-hint" role="button" tabindex="0">+ Ajouter ma photo</span>
+        <input type="file" id="photo-input" accept="image/*" style="display:none">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ PRÉSENTATION -->
+  <section id="presentation">
+    <div class="section reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">01</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Présentation</span>
+      </div>
+
+      <h2 class="section-title">À propos<br><em>de moi</em></h2>
+
+      <p class="pres-intro reveal reveal-delay-1">
+        Je m'appelle <strong>Manuella Tsoumou</strong>, étudiante en BTS SIO option SLAM à l'Efrei Paris.
+        Passionnée par l'informatique et les nouvelles technologies, je m'intéresse particulièrement
+        au développement d'applications et de sites web. Au cours de ma formation, j'ai développé
+        des compétences en programmation, en bases de données et en conception de solutions
+        informatiques répondant aux besoins des utilisateurs.
+      </p>
+
+      <div class="parcours-grid">
+        <div class="parcours-card reveal reveal-delay-2">
+          <div class="parcours-header">
+            <div class="parcours-icon">🎓</div>
+            <span class="parcours-label">Parcours académique</span>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">BTS SIO — option SLAM</div>
+                <div class="tl-org">Efrei, Paris Panthéon-Assas</div>
+                <ul>
+                  <li>Formation en alternance axée sur le développement d’applications et la gestion de projets informatiques.</li>
+                  <li>Projets académiques : développement d’une application de gestion de stock, création d’un site e-commerce, réalisation d’une application mobile de gestion des tâches.</li>
+                  <li>Compétences développées : programmation (PHP, Java, JavaScript), gestion de bases de données (MySQL), utilisation d’outils de développement (Git, Visual Studio Code).</li>
+                </ul>
+                <div class="tl-date">2024 – 2026</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">Bachelor Management et Gestion</div>
+                <div class="tl-org">Ascencia Business School</div>
+                <ul>
+                  <li>Formation en gestion d’entreprise, marketing et management, avec une spécialisation en gestion de projet.</li>
+                  </li>
+                </ul>
+                <div class="tl-date">2023 – 2024</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">Baccalauréat Professionnel</div>
+                <div class="tl-org">Dom Helder Camara</div>
+                <ul>
+                  <li>Baccalauréat professionnel en gestion-administration, avec une formation polyvalente en gestion d’entreprise, comptabilité et administration.</li>
+                  </li>
+                </ul>
+                <div class="tl-date">2022 – 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="parcours-card reveal reveal-delay-3">
+          <div class="parcours-header">
+            <div class="parcours-icon">💼</div>
+            <span class="parcours-label">Expérience professionnelle</span>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">Technicienne Support Management</div>
+                <div class="tl-org">Groupe Crit</div>
+                <ul>
+                  <li>Analyse, priorisation et suivi de plus de 50 tickets par semaine.</li>
+                  <li>
+                    Animation des onboarding (20-50 personnes) sur l’outil métier, améliorant l’autonomie et réduisant
+                    les demandes de support.</li>
+                  <li>Collaboration avec l’équipe de développement pour le debugging et l’amélioration fonctionnelle,
+                    avec 50+ bugs identifiés.</li>
+                </ul>
+                <div class="tl-date">2024 – 2026</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">Vendeuse de devise</div>
+                <div class="tl-org">Global Exchange</div>
+                <ul>
+                  <li>Achat et vente de devises : environ 30 à 40 opérations par jour, avec conseil sur les taux et les
+                    meilleures options de change.</li>
+                  <li>Gestion des transferts internationaux de fonds via Ria Money Transfer, incluant envoi et retrait
+                    pour 20+ transactions quotidiennes</li>
+                  <li>Service client : accueil, conseil et résolution de problèmes pour une clientèle internationale,
+                    avec un taux de satisfaction de 95 %.</li>
+                </ul>
+                <div class="tl-date">Juin – Août 2024</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-marker">
+                <div class="tl-dot"></div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-content">
+                <div class="tl-title">Apprentie Comptable</div>
+                <div class="tl-org">Exco Cacoges</div>
+                <ul>
+                  <li>Tenue de la comptabilité générale : saisie de 500+ écritures comptables, rapprochements bancaires
+                    et préparation des déclarations fiscales.</li>
+                  <li>Gestion administrative : suivi des factures, relances clients et fournisseurs, avec un taux de
+                    recouvrement de 90 %.</li>
+                  <li>Participation à la clôture mensuelle et annuelle, avec préparation des états financiers et
+                    collaboration avec les auditeurs externes.</li>
+                </ul>
+                <div class="tl-date">Juil – Août 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ BTS SIO -->
+  <div class="section-alt">
+    <section id="bts" class="section-inner reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">02</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">BTS SIO</span>
+      </div>
+
+      <h2 class="section-title">La formation<br><em>BTS SIO</em></h2>
+
+      <p class="bts-intro-text reveal reveal-delay-1">
+        Le BTS SIO (Services Informatiques aux Organisations) est une formation de niveau Bac+2
+        qui prépare aux métiers de l'informatique en entreprise — développement, gestion des
+        systèmes informatiques et maintenance des solutions numériques.
+      </p>
+
+      <div class="bts-grid">
+        <div class="bts-card reveal reveal-delay-2">
+          <div class="bts-option-label">Option</div>
+          <h3>SISR</h3>
+          <p class="bts-acronym">Solutions d'Infrastructure, Systèmes et Réseaux</p>
+          <p>
+            Forme des spécialistes capables d'installer, administrer et sécuriser
+            des infrastructures informatiques.<br><br>
+            <strong>Débouchés :</strong> Administrateur systèmes &amp; réseaux,
+            technicien support, pilote d'exploitation.
+          </p>
+        </div>
+
+        <div class="bts-card is-active reveal reveal-  delay-3">
+          <div class="bts-card-accent-bar"></div>
+          <div class="bts-badge"><span class="badge-star">✦</span> Mon option</div>
+          <div class="bts-option-label">Option</div>
+          <h3>SLAM</h3>
+          <p class="bts-acronym">Solutions Logicielles et Applications Métiers</p>
+          <p>
+            Forme des développeurs capables de concevoir, développer et maintenir
+            des applications informatiques.<br><br>
+            <strong>Débouchés :</strong> Développeur d'applications,
+            développeur web, analyste-programmeur.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════ COMPÉTENCES -->
+  <section id="competences">
+    <div class="section reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">03</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Compétences</span>
+      </div>
+
+      <h2 class="section-title">Mes <em>compétences</em><br>techniques</h2>
+
+      <div class="comp-grid">
+        <div class="comp-card reveal reveal-delay-1">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">⌨️</div>
+            <span class="comp-card-label">Langages de programmation</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">HTML / CSS</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">JavaScript</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">PHP</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Java</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">C#</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comp-card reveal reveal-delay-2">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🛠️</div>
+            <span class="comp-card-label">Outils</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Git / GitHub</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Linux</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Figma</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Visual Studio Code</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">VMware</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comp-card reveal reveal-delay-3">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🛡️</div>
+            <span class="comp-card-label">Cybersécurité</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">VMware</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Notions OWASP</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Bonnes pratiques sécurité</span>
+            </div>
+          </div>
+        </div>
+        <div class="comp-card reveal reveal-delay-4">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🛡️</div>
+            <span class="comp-card-label">Gestion de projets</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Trello</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Confluence</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Canva</span>
+            </div>
+          </div>
+        </div>
+        <div class="comp-card reveal reveal-delay-3">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🛡️</div>
+            <span class="comp-card-label">Virtualisation</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">VMware</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Azure Cloud</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">Bonnes pratiques sécurité</span>
+            </div>
+          </div>
+        </div>
+        <div class="comp-card reveal reveal-delay-3">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🛡️</div>
+            <span class="comp-card-label">Bases de données</span>
+          </div>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">SQL</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">ProgSQL</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">PhpMyAdmin</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">MariaDB</span>
+            </div>
+            <div class="skill-row">
+              <div class="skill-bullet"></div><span class="skill-name">MySQL</span>
+            </div>
+          </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ PROJETS -->
+  <div class="section-alt">
+    <section id="projets" class="section-inner reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">04</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Projets</span>
+      </div>
+
+      <h2 class="section-title">Réalisations<br><em>&amp; projets</em></h2>
+      <p class="section-lead reveal reveal-delay-1">
+        Cliquez sur un projet pour découvrir les détails, les technologies utilisées,
+        et accéder directement au site ou au code source.
+      </p>
+
+      <div class="proj-grid">
+
+        <article class="proj-card reveal reveal-delay-1" onclick="openModal('proj1')" role="button" tabindex="0"
+          aria-label="Voir le projet Gestion de stock">
+          <div class="proj-thumb proj-thumb-1">
+            <span class="proj-thumb-icon">📦</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-index">Projet 01</div>
+            <h3>Application de gestion de stock</h3>
+            <p>Application web PHP &amp; MySQL pour la gestion des stocks d'une entreprise fictive.</p>
+            <div class="tag-list">
+              <span class="tag tag-blue">PHP</span>
+              <span class="tag tag-blue">MySQL</span>
+              <span class="tag tag-blue">HTML/CSS</span>
+            </div>
+            <button class="proj-cta">Voir le projet →</button>
+          </div>
+        </article>
+
+        <article class="proj-card reveal reveal-delay-2" onclick="openModal('proj2')" role="button" tabindex="0"
+          aria-label="Voir le projet e-commerce">
+          <div class="proj-thumb proj-thumb-2">
+            <span class="proj-thumb-icon">🛒</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-index">Projet 02</div>
+            <h3>Site e-commerce</h3>
+            <p>Site e-commerce complet avec panier dynamique et système de paiement fictif.</p>
+            <div class="tag-list">
+              <span class="tag tag-purple">HTML</span>
+              <span class="tag tag-purple">CSS</span>
+              <span class="tag tag-purple">JavaScript</span>
+            </div>
+            <button class="proj-cta" onclick="window.open('https://holyshopcongo.free.nf/?i=1', '_blank')">
+              Voir le projet →
+            </button>
+          </div>
+        </article>
+
+        <article class="proj-card reveal reveal-delay-3" onclick="openModal('proj3')" role="button" tabindex="0"
+          aria-label="Voir le projet application mobile">
+          <div class="proj-thumb proj-thumb-3">
+            <span class="proj-thumb-icon">📱</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-index">Projet 03</div>
+            <h3>Application mobile — tâches</h3>
+            <p>Application Android en Java pour la gestion des tâches avec stockage local.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">Java</span>
+              <span class="tag tag-green">Android</span>
+              <span class="tag tag-amber">SQLite</span>
+            </div>
+            <button class="proj-cta">Voir le projet →</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════ CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">05</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Certifications</span>
+      </div>
+
+      <h2 class="section-title">Certifications<br><em>&amp; attestations</em></h2>
+
+      <div class="cert-empty reveal reveal-delay-1">
+        <div class="cert-empty-icon">🏅</div>
+        <p>Certifications et attestations à venir.<br><span>Section en cours de construction.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ EPREUVE E6 -->
+
+  <!-- ═══════════════════════════════════════ EPREUVE E6 -->
+  <section id="epreuve-e6">
+    <div class="section reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">06</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Epreuve E6</span>
+      </div>
+
+      <h2 class="section-title">Tableau de synthèse<br><em>&amp; réalisations professionnelles</em></h2>
+
+      <!-- Bloc tableau de synthèse -->
+      <div class="e6-grid">
+        <div class="e6-card reveal reveal-delay-1">
+          <h3 class="e6-title">Tableau de synthèse</h3>
+
+          <div class="e6-pdf-wrap">
+            <embed src="/cv/Tablea de compétences.pdf" type="application/pdf" width="100%" height="500px" />
+          </div>
+
+          <div class="e6-actions">
+            <a href="/cv/Tablea de compétences.pdf" target="_blank" class="btn btn-primary">
+              Voir le tableau de synthèse
+            </a>
+          </div>
+        </div>
+
+        <!-- Bloc détails par bloc de compétences -->
+        <div class="e6-card reveal reveal-delay-2">
+          <h3 class="e6-title">Détail des réalisations par bloc</h3>
+          <ul class="e6-list">
+            <li>
+              <a href="bloc_de_competences/gerer-patrimoine-informatique.html" class="btn btn-outline">
+                Bloc 1 – Gérer le patrimoine informatique
+              </a>
+            </li>
+            <li>
+              <a href="bloc_de_competences/repondre-incidents.html" class="btn btn-outline">
+                Bloc 2 – Répondre aux incidents et aux demandes d’assistance et d’évolution
+              </a>
+            </li>
+            <li>
+              <a href="bloc_de_competences/developper-presence-en-ligne.html" class="btn btn-outline">
+                Bloc 3 – Développer la présence en ligne de l’organisation
+              </a>
+            </li>
+            <li>
+              <a href="bloc_de_competences/travailler-en-mode-projet.html" class="btn btn-outline">
+                Bloc 4 – Travailler en mode projet
+              </a>
+            </li>
+            <li>
+              <a href="bloc_de_competences/mettre-a-disposition-service-informatique.html" class="btn btn-outline">
+                Bloc 5 – Mettre à disposition des utilisateurs un service informatique
+              </a>
+            </li>
+            <li>
+              <a href="bloc_de_competences/organiser-developpement-professionnel.html" class="btn btn-outline">
+                Bloc 6 – Organiser son développement professionnel
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════════════════════════════ VEILLE -->
+  <div class="section-alt">
+    <section id="veille" class="section-inner reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">06</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Veille technologique</span>
+      </div>
+
+      <h2 class="section-title">Veille<br><em>technologique</em></h2>
+
+      <div class="veille-wrap reveal reveal-delay-1">
+        <div class="veille-banner">
+          <span class="veille-cat">Intelligence Artificielle &amp; Finance</span>
+          <h2>L'IA : un levier stratégique dans le secteur financier (2024–2026)</h2>
+          <span class="meta">Veille technologique · BTS SIO SLAM · Manuella Tsoumou</span>
+        </div>
+
+        <div class="veille-body">
+          <div class="veille-block">
+            <h3>Introduction</h3>
+            <p>L'intelligence artificielle occupe une place centrale dans la transformation du secteur financier. Entre
+              2024 et 2026, elle s'impose comme un levier stratégique permettant d'améliorer la performance
+              opérationnelle, la gestion des risques et la personnalisation des services.</p>
+          </div>
+
+          <div class="veille-divider"></div>
+
+          <div class="veille-block">
+            <h3>1. Transformation des activités financières</h3>
+            <h4>1.1 Automatisation et optimisation</h4>
+            <p>L'IA permet l'automatisation de nombreuses tâches financières (comptabilité, reporting réglementaire,
+              contrôles internes), réduisant ainsi les coûts et les erreurs humaines.</p>
+            <h4>1.2 Aide à la décision et analyse prédictive</h4>
+            <p>Grâce au big data et au machine learning, l'IA améliore les capacités de prévision financière et devient
+              un outil clé d'aide à la décision stratégique.</p>
+          </div>
+
+          <div class="veille-divider"></div>
+
+          <div class="veille-block">
+            <h3>2. Performance et innovation</h3>
+            <h4>2.1 Gestion des risques et lutte contre la fraude</h4>
+            <p>Les algorithmes d'IA permettent une détection rapide et précise des fraudes et une meilleure évaluation
+              des risques de crédit.</p>
+            <h4>2.2 Personnalisation des services financiers</h4>
+            <p>Les robo-conseillers et systèmes intelligents proposent des services personnalisés, améliorant
+              l'expérience client et la fidélisation.</p>
+          </div>
+
+          <div class="veille-divider"></div>
+
+          <div class="veille-block">
+            <h3>3. Enjeux réglementaires, éthiques et humains</h3>
+            <h4>3.1 Gouvernance et conformité</h4>
+            <p>L'utilisation de l'IA en finance implique des exigences accrues en matière de transparence,
+              d'explicabilité des algorithmes et de protection des données personnelles.</p>
+            <h4>3.2 Transformation des compétences</h4>
+            <p>Les métiers de la finance évoluent vers des compétences analytiques, technologiques et éthiques,
+              renforçant le rôle stratégique des professionnels.</p>
+          </div>
+
+          <div class="veille-divider"></div>
+
+          <div class="veille-block">
+            <h3>4. Perspectives à l'horizon 2026</h3>
+            <p>À l'horizon 2026, l'IA devrait être pleinement intégrée aux stratégies financières, favorisant
+              l'innovation, la compétitivité et l'inclusion financière à l'échelle mondiale.</p>
+          </div>
+        </div>
+
+        <div class="veille-sources">
+          <div class="veille-sources-label">Sources &amp; références</div>
+          <a class="source-link" href="https://www.oecd.org/en/events/2025/07/artificial-intelligence-in-finance.html"
+            target="_blank" rel="noopener">OCDE – Artificial Intelligence in Finance (2025)</a>
+          <a class="source-link" href="https://www.reuters.com/business/finance/" target="_blank" rel="noopener">Reuters
+            – AI and Financial Services</a>
+          <a class="source-link" href="https://www.sciencedirect.com/" target="_blank" rel="noopener">ScienceDirect –
+            Artificial Intelligence in Finance</a>
+          <a class="source-link" href="https://arxiv.org/" target="_blank" rel="noopener">arXiv – Research on AI and
+            Financial Systems</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════ CONTACT -->
+  <section id="contact">
+    <div class="section reveal">
+      <div class="section-eyebrow">
+        <span class="eyebrow-num">07</span>
+        <div class="eyebrow-rule"></div>
+        <span class="eyebrow-label">Contact</span>
+      </div>
+
+      <h2 class="section-title">Travaillons<br><em>ensemble</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info-card reveal reveal-delay-1">
+          <div class="contact-info-label">Informations</div>
+          <div class="contact-row"><span class="cr-key">Nom</span><span class="cr-val">Manuella Tsoumou</span></div>
+          <div class="contact-row"><span class="cr-key">Formation</span><span class="cr-val">BTS SIO SLAM</span></div>
+          <div class="contact-row"><span class="cr-key">École</span><span class="cr-val">Efrei Paris</span></div>
+          <div class="contact-row"><span class="cr-key">Alternance</span><span class="cr-val">Groupe Crit</span></div>
+          <div class="contact-row"><span class="cr-key">GitHub</span><span class="cr-val"><a href="https://github.com"
+                target="_blank">github.com</a></span></div>
+          <div class="contact-row"><span class="cr-key">LinkedIn</span><span class="cr-val"><a
+                href="https://linkedin.com" target="_blank">linkedin.com</a></span></div>
+        </div>
+
+        <div class="form-wrap reveal reveal-delay-2">
+          <div class="form-label-row">Envoyer un message</div>
+          <div class="form-2col">
+            <div class="form-group"><label for="f-nom">Nom</label><input type="text" id="f-nom" placeholder="Dupont">
+            </div>
+            <div class="form-group"><label for="f-prenom">Prénom</label><input type="text" id="f-prenom"
+                placeholder="Jean"></div>
+          </div>
+          <div class="form-group"><label for="f-email">Email</label><input type="email" id="f-email"
+              placeholder="jean@example.com"></div>
+          <div class="form-group"><label for="f-tel">Téléphone</label><input type="tel" id="f-tel"
+              placeholder="+33 6 00 00 00 00"></div>
+          <div class="form-group"><label for="f-msg">Message</label><textarea id="f-msg"
+              placeholder="Votre message..."></textarea></div>
+          <button class="form-submit">Envoyer le message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">MT<span>.</span></div>
+      <span class="footer-copy">
+        Manuella Tsoumou · BTS SIO SLAM · Efrei Paris · 2024–2026
+      </span>
+      <span class="footer-copy">
+        Fait avec <span class="footer-heart">♥</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════ MODALS -->
+
+  <!-- Modal Projet 1 -->
+  <div class="modal-backdrop" id="modal-proj1" role="dialog" aria-modal="true" aria-labelledby="m1-title">
+    <div class="modal">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('proj1')" aria-label="Fermer">✕</button>
+        <div class="modal-num">Projet 01</div>
+        <h2 id="m1-title">Application de gestion de stock</h2>
+        <span class="modal-sub">Développement web · PHP &amp; MySQL</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-thumb proj-thumb-1"><span style="font-size:48px;opacity:.35">📦</span></div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Description</div>
+          <p class="modal-desc">Conception et développement d'une application web en PHP et MySQL pour la gestion des
+            stocks d'une entreprise fictive. L'application permet de suivre les entrées et sorties de produits, gérer
+            les alertes de stock bas et générer des rapports.</p>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Technologies</div>
+          <div class="tag-list">
+            <span class="tag tag-blue">PHP</span>
+            <span class="tag tag-blue">MySQL</span>
+            <span class="tag tag-blue">HTML5</span>
+            <span class="tag tag-blue">CSS3</span>
+            <span class="tag tag-amber">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Fonctionnalités</div>
+          <ul class="modal-features">
+            <li>Authentification sécurisée par rôles (admin / opérateur)</li>
+            <li>Tableau de bord avec indicateurs clés et alertes</li>
+            <li>Gestion CRUD complète des produits et catégories</li>
+            <li>Historique détaillé des mouvements de stock</li>
+            <li>Export des données au format CSV</li>
+          </ul>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" target="_blank">Voir le site →</a>
+          <a href="https://github.com" class="btn btn-outline" target="_blank">Code GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Projet 2 -->
+  <div class="modal-backdrop" id="modal-proj2" role="dialog" aria-modal="true" aria-labelledby="m2-title">
+    <div class="modal">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('proj2')" aria-label="Fermer">✕</button>
+        <div class="modal-num">Projet 02</div>
+        <h2 id="m2-title">Site e-commerce</h2>
+        <span class="modal-sub">Développement web · HTML / CSS / JavaScript</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-thumb proj-thumb-2"><span style="font-size:48px;opacity:.35">🛒</span></div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Description</div>
+          <p class="modal-desc">Réalisation d'un site e-commerce complet en HTML, CSS et JavaScript avec intégration
+            d'un système de paiement fictif. Le projet met l'accent sur la conception UI/UX et la gestion d'un panier
+            dynamique côté client.</p>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Technologies</div>
+          <div class="tag-list">
+            <span class="tag tag-purple">HTML5</span>
+            <span class="tag tag-purple">CSS3</span>
+            <span class="tag tag-purple">JavaScript</span>
+            <span class="tag tag-amber">LocalStorage</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Fonctionnalités</div>
+          <ul class="modal-features">
+            <li>Catalogue produits avec filtres par catégorie</li>
+            <li>Panier d'achat dynamique avec persistance (LocalStorage)</li>
+            <li>Simulation de processus de paiement</li>
+            <li>Design responsive — mobile, tablette, desktop</li>
+            <li>Animations CSS pour une expérience utilisateur fluide</li>
+          </ul>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" target="_blank">Voir le site →</a>
+          <a href="https://github.com" class="btn btn-outline" target="_blank">Code GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Projet 3 -->
+  <div class="modal-backdrop" id="modal-proj3" role="dialog" aria-modal="true" aria-labelledby="m3-title">
+    <div class="modal">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('proj3')" aria-label="Fermer">✕</button>
+        <div class="modal-num">Projet 03</div>
+        <h2 id="m3-title">Application mobile — Gestion de tâches</h2>
+        <span class="modal-sub">Développement Android · Java &amp; SQLite</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-thumb proj-thumb-3"><span style="font-size:48px;opacity:.35">📱</span></div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Description</div>
+          <p class="modal-desc">Conception d'une application mobile Android en Java pour la gestion des tâches
+            quotidiennes. L'application offre une interface utilisateur intuitive avec persistance locale des données
+            via SQLite.</p>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Technologies</div>
+          <div class="tag-list">
+            <span class="tag tag-green">Java</span>
+            <span class="tag tag-green">Android Studio</span>
+            <span class="tag tag-amber">SQLite</span>
+            <span class="tag tag-green">XML Layouts</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <div class="modal-section-label">Fonctionnalités</div>
+          <ul class="modal-features">
+            <li>Création, modification et suppression de tâches</li>
+            <li>Catégorisation et priorisation des tâches</li>
+            <li>Notifications de rappel pour les échéances</li>
+            <li>Interface Material Design avec navigation fluide</li>
+            <li>Persistance locale des données via SQLite</li>
+          </ul>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" target="_blank">Télécharger l'APK →</a>
+          <a href="https://github.com" class="btn btn-outline" target="_blank">Code GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
