@@ -1,6 +1,5 @@
 /* ============================================================
-   MANUELLA TSOUMOU — Portfolio
-   script.js
+   MANUELLA TSOUMOU — Portfolio — script.js
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -8,18 +7,13 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── Custom cursor ───────────────────────────────────── */
   const dot  = document.getElementById('cursor-dot');
   const ring = document.getElementById('cursor-ring');
-
-  let mouseX = 0, mouseY = 0;
-  let ringX  = 0, ringY  = 0;
-  let rafId  = null;
+  let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
 
   document.addEventListener('mousemove', e => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
+    mouseX = e.clientX; mouseY = e.clientY;
     dot.style.left = mouseX + 'px';
     dot.style.top  = mouseY + 'px';
   });
-
   document.addEventListener('mousedown', () => ring.classList.add('clicking'));
   document.addEventListener('mouseup',   () => ring.classList.remove('clicking'));
 
@@ -28,14 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
     ringY += (mouseY - ringY) * 0.12;
     ring.style.left = ringX + 'px';
     ring.style.top  = ringY + 'px';
-    rafId = requestAnimationFrame(lerpRing);
+    requestAnimationFrame(lerpRing);
   }
   lerpRing();
 
-  const hoverTargets = document.querySelectorAll(
-    'a, button, .proj-card, .parcours-card, .comp-card, .bts-card, .card, label'
-  );
-  hoverTargets.forEach(el => {
+  document.querySelectorAll('a, button, .proj-card, .parcours-card, .bts-card, .cert-card, label').forEach(el => {
     el.addEventListener('mouseenter', () => ring.classList.add('hovered'));
     el.addEventListener('mouseleave', () => ring.classList.remove('hovered'));
   });
@@ -48,11 +39,9 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', () => {
     const scrolled = window.scrollY;
     const total    = document.body.scrollHeight - window.innerHeight;
-    const pct      = total > 0 ? (scrolled / total) * 100 : 0;
-    progressBar.style.width = pct + '%';
-
+    progressBar.style.width = (total > 0 ? (scrolled / total) * 100 : 0) + '%';
     backTop.classList.toggle('visible', scrolled > 500);
-    navbar.classList.toggle('scrolled',  scrolled > 60);
+    navbar.classList.toggle('scrolled', scrolled > 60);
   }, { passive: true });
 
   backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
@@ -75,15 +64,14 @@ document.addEventListener('DOMContentLoaded', () => {
   sections.forEach(s => navObserver.observe(s));
 
   /* ── Mobile burger ───────────────────────────────────── */
-  const burger   = document.getElementById('burger');
-  const navList  = document.getElementById('nav-list');
+  const burger  = document.getElementById('burger');
+  const navList = document.getElementById('nav-list');
 
   burger.addEventListener('click', () => {
     const open = navList.classList.toggle('open');
     burger.textContent = open ? '✕' : '☰';
     burger.setAttribute('aria-expanded', open);
   });
-
   navList.querySelectorAll('a').forEach(a => {
     a.addEventListener('click', () => {
       navList.classList.remove('open');
@@ -110,13 +98,10 @@ document.addEventListener('DOMContentLoaded', () => {
       'Développeuse Web',
       'BTS SIO SLAM',
       'Efrei Paris',
-      'Passionnée d\'informatique',
+      "Passionnée d'informatique",
       'Future développeuse senior',
     ];
-    let phraseIdx  = 0;
-    let charIdx    = 0;
-    let isDeleting = false;
-    let timeout    = null;
+    let phraseIdx = 0, charIdx = 0, isDeleting = false;
 
     function type() {
       const current = phrases[phraseIdx];
@@ -124,98 +109,81 @@ document.addEventListener('DOMContentLoaded', () => {
         typeEl.textContent = current.slice(0, charIdx + 1);
         charIdx++;
         if (charIdx === current.length) {
-          timeout = setTimeout(() => { isDeleting = true; type(); }, 2200);
+          setTimeout(() => { isDeleting = true; type(); }, 2200);
           return;
         }
       } else {
         typeEl.textContent = current.slice(0, charIdx - 1);
         charIdx--;
         if (charIdx === 0) {
-          isDeleting  = false;
-          phraseIdx   = (phraseIdx + 1) % phrases.length;
+          isDeleting = false;
+          phraseIdx  = (phraseIdx + 1) % phrases.length;
         }
       }
-      timeout = setTimeout(type, isDeleting ? 35 : 65);
+      setTimeout(type, isDeleting ? 35 : 65);
     }
-
     setTimeout(type, 1400);
   }
 
-  /* ── Photo upload ────────────────────────────────────── */
-
-
-  /* ── Project modals ──────────────────────────────────── */
+  /* ── Modals projets ──────────────────────────────────── */
   function openModal(id) {
     const backdrop = document.getElementById('modal-' + id);
     if (!backdrop) return;
     backdrop.classList.add('open');
     document.body.style.overflow = 'hidden';
-    // Trap focus
-    const firstFocusable = backdrop.querySelector('button, a');
-    if (firstFocusable) firstFocusable.focus();
+    const first = backdrop.querySelector('button, a');
+    if (first) first.focus();
   }
-
   function closeModal(id) {
     const backdrop = document.getElementById('modal-' + id);
     if (!backdrop) return;
     backdrop.classList.remove('open');
     document.body.style.overflow = '';
   }
-
-  // Expose globally for inline onclick
   window.openModal  = openModal;
   window.closeModal = closeModal;
 
-  // Close on backdrop click
   document.querySelectorAll('.modal-backdrop').forEach(backdrop => {
     backdrop.addEventListener('click', e => {
-      if (e.target === backdrop) {
-        const id = backdrop.id.replace('modal-', '');
-        closeModal(id);
-      }
+      if (e.target === backdrop) closeModal(backdrop.id.replace('modal-', ''));
     });
   });
-
-  // Close on Escape
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
-      document.querySelectorAll('.modal-backdrop.open').forEach(backdrop => {
-        const id = backdrop.id.replace('modal-', '');
-        closeModal(id);
-      });
+      document.querySelectorAll('.modal-backdrop.open').forEach(b => closeModal(b.id.replace('modal-', '')));
     }
   });
 
-  /* ── Smooth hover glow on cards ─────────────────────── */
-  document.querySelectorAll('.proj-card, .comp-card, .parcours-card').forEach(card => {
+  /* ── Modal certification ─────────────────────────────── */
+  window.openCertModal  = () => { document.getElementById('modal-cert').classList.add('open');    document.body.style.overflow = 'hidden'; };
+  window.closeCertModal = () => { document.getElementById('modal-cert').classList.remove('open'); document.body.style.overflow = ''; };
+
+  /* ── Glow on cards ───────────────────────────────────── */
+  document.querySelectorAll('.proj-card, .parcours-card').forEach(card => {
     card.addEventListener('mousemove', e => {
       const rect = card.getBoundingClientRect();
-      const x    = ((e.clientX - rect.left) / rect.width  * 100).toFixed(1);
-      const y    = ((e.clientY - rect.top)  / rect.height * 100).toFixed(1);
-      card.style.setProperty('--mouse-x', x + '%');
-      card.style.setProperty('--mouse-y', y + '%');
+      card.style.setProperty('--mouse-x', ((e.clientX - rect.left) / rect.width  * 100).toFixed(1) + '%');
+      card.style.setProperty('--mouse-y', ((e.clientY - rect.top)  / rect.height * 100).toFixed(1) + '%');
     });
   });
 
-  /* ── Subtle particle background in hero ─────────────── */
+  /* ── Hero particles ──────────────────────────────────── */
   const particlesContainer = document.getElementById('hero-particles');
   if (particlesContainer) {
-    const count = 14;
-    for (let i = 0; i < count; i++) {
+    for (let i = 0; i < 14; i++) {
       const p = document.createElement('span');
-      p.className = 'hero-particle';
       const size = 2 + Math.random() * 3;
       Object.assign(p.style, {
-        position:         'absolute',
-        width:            size + 'px',
-        height:           size + 'px',
-        borderRadius:     '50%',
-        background:       'rgba(26,26,255,' + (0.12 + Math.random() * 0.18) + ')',
-        left:             Math.random() * 100 + '%',
-        bottom:           Math.random() * 40 + '%',
-        animation:        `particle-drift ${4 + Math.random() * 4}s ease-in infinite`,
-        animationDelay:   Math.random() * 5 + 's',
-        pointerEvents:    'none',
+        position:       'absolute',
+        width:          size + 'px',
+        height:         size + 'px',
+        borderRadius:   '50%',
+        background:     'rgba(26,26,255,' + (0.12 + Math.random() * 0.18) + ')',
+        left:           Math.random() * 100 + '%',
+        bottom:         Math.random() * 40 + '%',
+        animation:      `particle-drift ${4 + Math.random() * 4}s ease-in infinite`,
+        animationDelay: Math.random() * 5 + 's',
+        pointerEvents:  'none',
       });
       particlesContainer.appendChild(p);
     }
@@ -229,11 +197,55 @@ document.addEventListener('DOMContentLoaded', () => {
       const orig = formSubmit.textContent;
       formSubmit.textContent = 'Message envoyé ✓';
       formSubmit.style.background = '#059669';
-      setTimeout(() => {
-        formSubmit.textContent = orig;
-        formSubmit.style.background = '';
-      }, 3000);
+      setTimeout(() => { formSubmit.textContent = orig; formSubmit.style.background = ''; }, 3000);
     });
   }
+
+  /* ── Veille DDoS — Recherche et filtres ─────────────── */
+  (function () {
+    const searchInput = document.getElementById('vt-search');
+    const grid        = document.getElementById('vt-articles-grid');
+    const vide        = document.getElementById('vt-vide');
+    const filtres     = document.querySelectorAll('.vt-filtre');
+    const counter     = document.getElementById('vt-count');
+
+    if (!searchInput || !grid) return;
+
+    let filtreActif  = 'tous';
+    let motRecherche = '';
+
+    function filtrer() {
+      const cards = grid.querySelectorAll('.vt-article-card');
+      let nbVisible = 0;
+      cards.forEach(card => {
+        const source      = card.dataset.source || '';
+        const titre       = card.dataset.titre  || '';
+        const resume      = (card.querySelector('.vt-card-resume')?.textContent || '').toLowerCase();
+        const q           = motRecherche.toLowerCase().trim();
+        const sourceOk    = filtreActif === 'tous' || source === filtreActif;
+        const rechercheOk = !q || titre.includes(q) || resume.includes(q) || source.toLowerCase().includes(q);
+        if (sourceOk && rechercheOk) { card.style.display = ''; nbVisible++; }
+        else                         { card.style.display = 'none'; }
+      });
+      if (vide)    vide.style.display  = nbVisible === 0 ? 'flex' : 'none';
+      if (counter) counter.textContent = nbVisible;
+    }
+
+    let debounce = null;
+    searchInput.addEventListener('input', () => {
+      motRecherche = searchInput.value;
+      clearTimeout(debounce);
+      debounce = setTimeout(filtrer, 200);
+    });
+
+    filtres.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filtres.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filtreActif = btn.dataset.filtre;
+        filtrer();
+      });
+    });
+  })();
 
 });
